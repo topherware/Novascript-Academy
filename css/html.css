@@ -1,0 +1,260 @@
+body{
+    background-color:#272829;
+}
+
+html, body {
+	padding: 0;
+	margin: 0;
+}
+
+.header {
+    width: 100%;
+    height: 50px;
+    background-color: #212223;
+    position: fixed;
+    display: flex;
+    justify-content: space-between;
+    z-index: 3;
+    margin-top: -50px;
+}
+
+.logo img {
+    width: 100px;
+    height: 100px;
+    margin-left: -25px;
+    margin-top: -25px;
+}
+
+.identity {
+    display: flex;
+}
+
+.identity .text {
+    color: white;
+    font-family: 'Oswald', sans-serif;
+    font-size: 12px;
+    margin-top: -10px;
+    margin-left: -23px;
+}
+
+.singup {
+    width: 80px;
+    height: 35px;
+    background-color: red;
+    border-radius: 10px;
+    text-align: center;
+    line-height: 35px;
+    margin-left: 10px;
+}
+
+.singup a {
+    text-decoration: none;
+    color: white;
+    font-family: 'Ubuntu', sans-serif;
+    font-weight: bolder;
+}
+
+.button {
+    display: flex;
+    margin-right: 20px;
+    margin-top: 7.5px;
+}
+
+.video {
+    width: 100%;
+    height: 350px;
+    background-color: #272829;
+    
+}
+
+.documentation {
+    width: 100%;
+    height: 350px;
+    background-color: #272829;
+    margin-top: -10px;
+}
+
+.community {
+    width: 100%;
+    height: 350px;
+    background-color: #272829;
+    margin-top: -10px;
+}
+
+.gambar {
+    width: 200px;
+    height: 200px;
+    background-color: grey;
+    border-radius: 25px;
+    
+}
+
+.materihtml {
+    display: flex;
+    margin-left: 20px;
+    margin-top: -10px;
+}
+
+.materihtml h1 {
+    color: whitesmoke;
+    font-family: 'Kanit', sans-serif;
+    font-size: 15px;
+    display: flex;
+    justify-content: center;
+}
+
+.html {
+    width: 230px;
+    height: 275px;
+    background-color: #272829;
+    margin-left: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+}
+
+.judul {
+    color: white;
+    font-family: 'Oswald', sans-serif;
+    font-size: 13px;
+    margin-left: 50px;
+    margin-top: 10px;
+}
+
+.footer {
+	height: 100px;
+	width: 100%;
+	background-color: #212223;
+}
+
+.sosmed {
+	text-align: center;
+	padding-top: 23px;
+	margin-bottom: -10px;
+}
+
+.sosmed a {
+	margin-left: 10px;
+	font-size: 25px;
+	color: white;
+	}
+
+.copyright {
+	text-align: center;
+	font-family: 'Poppins', sans-serif;
+	margin-bottom: 10px;
+	color: white;
+}
+
+.gambar img {
+    width: 150px;
+}
+
+.gambar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.gambar:hover {
+    transform: scale(1.1) translateY(-10px);
+}
+
+.header {
+    transform: translateY(-20px);
+    opacity: 0;
+    transition: 1s;
+}
+
+.headermuncul {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+.video {
+    transform: translateX(-100px);
+    opacity: 0;
+    transition: 1s;
+}
+
+.videomuncul {
+    transform: translateX(0);
+    opacity: 1;
+}
+
+.documentation {
+    transform: translateX(100px);
+    opacity: 0;
+    transition: 1s;
+}
+
+.documentationmuncul {
+    transform: translateX(0);
+    opacity: 1;
+}
+
+.community {
+    transform: translateX(-100px);
+    opacity: 0;
+    transition: 1s;
+}
+
+.communitymuncul {
+    transform: translateX(0);
+    opacity: 1;
+}
+
+.materi {
+    overflow-x: hidden;
+}
+
+.headermateri{
+    width: 100%;
+    height: 80px;
+    background-color: #272829;
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+}
+
+.containerheader {
+    width: 200px;
+    height: 75px;
+    background-color: #272829;
+    margin-left: 40px;
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.gambarheader img {
+    width: 65px;
+    margin-top: 5px;
+}
+
+.judulmateri {
+    color: white;
+    font-family: 'Oswald', sans-serif;
+    font-size: 25px;
+    margin-top: -5px;
+}
+
+.containerheader{
+    transform: translateX(-50px);
+    opacity: 0;
+    transition: 1s;
+}
+
+.containerheadermuncul{
+    transform: translateX(0);
+    opacity: 1;
+}
+
+hr {
+    z-index: 10;
+    height: 0.5px;
+    background-color: white;
+    border-radius: 1px;
+}

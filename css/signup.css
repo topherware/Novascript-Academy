@@ -1,0 +1,195 @@
+/* header */
+.singup {
+    background-color: white;
+}
+
+.home a {
+    color: white;
+}
+
+.footer {
+    background-color: #212223;
+}
+
+.singin a {
+    color: white;
+}
+
+.singup a {
+    color: #272829;
+    font-weight: 700;
+}
+
+
+
+.singupcontainer {
+    width: 100%;
+    height: 80vh;
+    background-color: #272829;
+    margin-top: 50px;
+}
+
+.singupcontainer {
+    display: flex;
+    justify-content: center;
+}
+
+.singupcont {
+    width: 80%;
+    height: 550px;
+    display: flex;
+    justify-content: center;
+}
+
+.gambar {
+    width: 30%;
+    margin-top: 60px;
+}
+
+.form {
+    width: 350px;
+    height: 550px;
+    background-color: #212223;
+    margin-top: 10px;
+    margin-left: 100px;
+    border-radius: 30px;
+}
+
+.logoform img {
+    width: 130px;
+    margin-top: -23px;
+    margin-left: -20px;
+}
+
+.judulform h1{
+    font-family: 'Kanit', sans-serif;
+    color: white;
+    margin-top: 0px;
+    margin-left: 20px;
+}
+
+.name, .email, .password, .confirm {
+    display: flex;
+    flex-direction: column;
+    color: white;
+    font-family: 'Kanit', sans-serif;
+}
+
+.haveacc {
+    display: flex;
+    align-items: baseline;
+}
+
+.name input, .email input, .password input, .confirm input {
+    width: 300px;
+    height: 20px;
+    border: none;
+    border-radius: 5px;
+    background: #272829;
+    margin-top: 5px;
+    color: white;
+    font-family: 'Kanit', sans-serif;
+}
+
+.name, .email, .password, .confirm {
+    margin-top: 5px;
+}
+
+.input {
+    margin-left: 21px;
+}
+
+.agree {
+    margin-left: 20px;
+    margin-top: 5px;
+    color: white;
+    font-family: 'Kanit', sans-serif;
+    display: flex;
+    align-items: center;
+    font-size: 12px;
+}
+
+.agree input {
+    border: none;
+    width: 20px;
+    height: 20px;
+}
+
+.singupcont button {
+    width: 305px;
+    height: 30px;
+    border: none;
+    border-radius: 7px;
+    font-family: 'Kanit', sans-serif;
+    color: white;
+    font-weight: bolder;
+    background-color: #272829;
+    margin-top: 5px;
+    margin-left: 20px;
+}
+
+.haveacc {
+    color: white;
+    font-family: 'Kanit', sans-serif;
+    margin-left: 20px;
+    margin-top: 3px;
+    font-size: 12px;
+}
+
+.haveacc a {
+    text-decoration: none;
+    color: white;
+    font-family: 'Kanit', sans-serif;
+    margin-left: 5px;
+    font-weight: bolder;
+}
+
+.salah {
+    color: red;
+    font-size: 5px;
+    font-family: 'Kanit', sans-serif;
+    margin-left: 20px;
+    margin-top: 5px;
+}
+
+.header {
+    transform: translateY(-20px);
+    opacity: 0;
+    transition: 1s;
+}
+
+.headermuncul {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+body {
+    background-color: #272829;
+    overflow: hidden;
+}
+
+.gambar {
+    transform: translateX(-100px);
+    opacity: 0;
+    transition: 1s;
+}
+
+.form {
+    transform: translateX(100px);
+    opacity: 0;
+    transition: 1s;
+}
+
+.gambarmuncul {
+    transform: translateX(0);
+    opacity: 1;
+}
+
+.formmuncul {
+    transform: translateX(0);
+    opacity: 1;
+}
+
+
+
+

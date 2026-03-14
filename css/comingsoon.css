@@ -1,0 +1,197 @@
+body{
+    background-color:#272829;
+}
+
+html, body {
+	padding: 0;
+	margin: 0;
+}
+
+.header {
+    width: 100%;
+    height: 50px;
+    background-color: #212223;
+    position: fixed;
+    display: flex;
+    justify-content: space-between;
+    z-index: 3;
+}
+
+.logo img {
+    width: 100px;
+    height: 100px;
+    margin-left: -25px;
+    margin-top: -25px;
+}
+
+.identity {
+    display: flex;
+}
+
+.identity .text {
+    color: white;
+    font-family: 'Oswald', sans-serif;
+    font-size: 12px;
+    margin-top: -10px;
+    margin-left: -23px;
+}
+
+.singup {
+    width: 80px;
+    height: 35px;
+    background-color: red;
+    border-radius: 10px;
+    text-align: center;
+    line-height: 35px;
+    margin-left: 10px;
+}
+
+.singup a {
+    text-decoration: none;
+    color: white;
+    font-family: 'Ubuntu', sans-serif;
+    font-weight: bolder;
+}
+
+.button {
+    display: flex;
+    margin-right: 20px;
+    margin-top: 7.5px;
+}
+
+.footer {
+	height: 100px;
+	width: 100%;
+	background-color: #212223;
+}
+
+.sosmed {
+	text-align: center;
+	padding-top: 23px;
+	margin-bottom: -10px;
+}
+
+.sosmed a {
+	margin-left: 10px;
+	font-size: 25px;
+	color: white;
+	}
+
+.copyright {
+	text-align: center;
+	font-family: 'Poppins', sans-serif;
+	margin-bottom: 10px;
+	color: white;
+}
+
+.comingsoon {
+    width: 100%;
+    height: 86vh;
+}
+
+.containercomingsoon{
+    width: 70vw;
+    height: 500px;
+    background-color: #212223;
+    border-radius: 20px;
+    border: 2px solid white;
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.comingsoon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.utama {
+    color: white;
+    font-family: 'Oswald', sans-serif;
+    font-size: 50px;
+    margin-top: -100px;
+}
+
+.tengah {
+    color: white;
+    font-family: 'Oswald', sans-serif;
+    font-size: 20px;
+    margin-top: -100px;
+}
+
+.bawah {
+    width: 700px;
+    text-align: center;
+    color: white;
+    font-family: 'Kanit', sans-serif;
+    margin-top: -30px;
+}
+
+.buttonback a {
+    color: white;
+    font-weight: bolder;
+    font-family: 'Ubuntu', sans-serif;
+    text-decoration: none;
+}
+
+.buttonback {
+    width: 75px;
+    height: 40px;
+    background-color: red;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.buttonback:hover {
+    cursor: pointer;
+}
+
+.back a {
+    color: white;
+    font-weight: bolder;
+    font-family: 'Ubuntu', sans-serif;
+    text-decoration: none;
+}
+
+.back {
+    width: 75px;
+    height: 35px;
+    background-color: red;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 7.5px;
+    margin-left: -120px;
+}
+
+.back:hover {
+    cursor: pointer;
+}
+
+.header {
+    transform: translateY(-20px);
+    opacity: 0;
+    transition: 1s;
+}
+
+.headermuncul {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+.containercomingsoon{
+    opacity: 0;
+    transform: translateY(-100px);
+    transition: 1s;
+}
+
+.containercomingsoonmuncul {
+    opacity: 1;
+    transform: translateY(0);
+}

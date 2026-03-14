@@ -1,0 +1,729 @@
+body{
+    background-color:#272829;
+}
+
+html, body {
+	padding: 0;
+	margin: 0;
+}
+
+.header {
+    width: 100%;
+    height: 50px;
+    background-color: red;
+    position: fixed;
+    display: flex;
+    justify-content: space-between;
+    z-index: 3;
+}
+
+.logo img {
+    width: 100px;
+    height: 100px;
+    margin-left: -25px;
+    margin-top: -25px;
+}
+
+.identity {
+    display: flex;
+}
+
+.identity .text {
+    color: white;
+    font-family: 'Oswald', sans-serif;
+    font-size: 12px;
+    margin-top: -10px;
+    margin-left: -23px;
+}
+
+.singup {
+    width: 80px;
+    height: 35px;
+    background-color: red;
+    border-radius: 10px;
+    text-align: center;
+    line-height: 35px;
+    margin-left: 10px;
+}
+
+.singup a {
+    text-decoration: none;
+    color: white;
+    font-family: 'Ubuntu', sans-serif;
+    font-weight: bolder;
+}
+
+.button {
+    display: flex;
+    margin-right: 20px;
+    margin-top: 7.5px;
+}
+/* section */
+.gallery {
+    width: 100%;
+    height: 400px;
+    background-color: #272829;
+    margin-top: 50px;
+    display: flex;
+}
+
+.materi {
+    width: 100%;
+    height: 650px;
+    background-color: #212223;
+    position: relative;
+}
+
+.fitur {
+    width: 100%;
+    height: 310px;
+    background-color: #212223;
+}
+
+.join {
+    width: 100%;
+    height: 570px;
+    background-color: #212223;
+}
+
+/* header */ 
+
+.home {
+    background-color: white;
+}
+
+.home a {
+    color: #272829;
+}
+
+.singup {
+    background-color: #272829;
+}
+
+.singin a, .singup a {
+    color: white;
+}
+
+
+
+.kiri {
+    width: 700px;
+    margin-left: 50px;
+    margin-top: 65px;
+}
+
+.maintext {
+    width: 700px;
+}
+
+.bodytext {
+    width: 500px;
+}
+
+.gallery .tulisan h1 {
+    color: white;
+    line-height: 15px;
+    font-family: 'Kanit', sans-serif;
+    font-size: 29px;
+}
+
+.gallery .tulisan h2 {
+    color: white;
+    font-family: 'Kanit', sans-serif;
+}
+
+.kanan img {
+    width: 500px;
+    margin-top: 10px;
+    margin-left: -20px;
+}
+
+.tombol a {
+    text-decoration: none;
+    color: white;
+    font-family: 'Ubuntu', sans-serif;
+    font-weight: bolder;
+}
+
+.tombol {
+    width: 125px;
+    height: 40px;
+    background-color: orangered;
+    text-align: center;
+    line-height: 40px;
+    border-radius: 10px;
+}
+
+.tombol:hover, .singin:hover, .singup:hover {
+    cursor: pointer;
+}
+
+.logomateri img, .logofitur img {
+    width: 150px;
+}
+
+.barissatu, .barisdua, .logofitur {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.materi h1 {
+    color: white;
+    font-family: 'Oswald', sans-serif;
+    margin-left: 55px;
+    font-size: 25px;
+}
+
+.tulisanmateri {
+    margin-top: 80px;
+}
+
+.logomateri h2{
+    color: white;
+    font-family: 'Kanit', sans-serif;
+    margin-top: 0px;
+}
+
+.javascript h2 {
+    margin-left: 15px;
+}
+
+.html h2{
+    margin-left: 40px;
+}
+
+.css h2 {
+    margin-left:55px;
+}
+
+.python h2 {
+    margin-left: 32px;
+    margin-top: -48px;
+}
+
+.python img {
+    width: 200px;
+    margin-left: -30px;
+}
+
+.java h2 {
+    margin-left: 45px;
+}
+
+.swift h2 {
+    margin-left: 45px;
+}
+
+.logomateri {
+    margin-top: 60px;
+}
+
+.logofitur {
+    margin-top: 35px;
+}
+
+.fitur .tulisanfitur h1{
+    color: white;
+    font-family: 'Oswald', sans-serif;
+    margin-left: 55px;
+    font-size: 25px;
+    margin-top: -9px;
+}
+
+.fitur .logofitur h2 {
+    color: white;
+    font-family: 'Kanit', sans-serif;
+}
+
+.roadmap h2 {
+    margin-left: 18px;
+}
+
+.video h2 {
+    margin-left: 43px;
+}
+
+.community h2 {
+    margin-left: 13px;
+}
+
+.question h2 {
+    margin-left: 25px;
+}
+
+.logofitur h2 {
+    margin-top: 5px;
+}
+
+.containerjoin {
+    width: 90%;
+    height: 450px;
+    background-color: #272829;
+    border-radius: 20px;
+    margin-top: 20px;
+    display: flex;
+}
+
+.join {
+    display: flex;
+    justify-content: center;
+}
+
+.kirijoin {
+    width: 600px;
+    margin-left: 50px;
+    margin-top: 95px;
+}
+
+.utamajoin {
+    line-height: 15px;
+    color: white;
+    font-family: 'Kanit', sans-serif;
+    font-size: 15px;
+}
+
+.bodyjoin {
+    color: white;
+    font-family: 'Kanit', sans-serif;
+}
+
+.tomboljoin {
+    width: 100px;
+    height: 40px;
+    background-color: orangered;
+    text-align: center;
+    line-height: 40px;
+    border-radius: 10px;
+    margin-top: 40px;
+}
+
+.tomboljoin a {
+    text-decoration: none;
+    color: white;
+    font-family: 'Ubuntu', sans-serif;
+    font-weight: bolder;
+}
+
+.kananjoin img {
+    width: 500px;
+    margin-top: 40px;
+}
+
+footer {
+	background-color: rgba(0,0,0,0.8);
+}
+
+.materipop {
+    display: flex;
+    justify-content: center;
+    margin-top: -900px;
+} 
+
+.htmlpop{
+    width: 700px;
+    height: 400px;
+    background-color: #272829;
+    position: fixed;
+    z-index: 10;
+    border: 2px solid white;
+    border-radius: 5px;
+    visibility: hidden;
+    opacity: 0;
+    transition: .3s;
+}
+
+.close{
+    color: white;
+    font-size: 35px;
+    position: absolute;
+    right: 10px;
+    top: 5px;
+}
+
+.close:hover {
+    cursor: pointer;
+    transform: scale(1.2);
+}
+
+.gambar img {
+    width: 150px;
+}
+
+.bodyhtmls{
+    width: 600px;
+    text-align: center;
+    color: white;
+    font-family: 'Kanit', sans-serif;
+    margin-left: 50px;
+    margin-top: -20px;
+}
+
+.kepalahtml {
+    color: white;
+    font-family: 'Oswald', sans-serif;
+    margin-top: 55px;
+}
+
+.gambar{
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+}
+
+.judulhtml{
+    display: flex;
+    justify-content: center;
+    margin-left: -55px;
+    margin-top: -20px;
+}
+
+.openpopup {
+    opacity: 1;
+    visibility: visible;
+}
+
+.html:hover, .css:hover, .javascript:hover, .python:hover, .java:hover, .swift:hover {
+    cursor: pointer;
+}
+
+.bodycss{
+    width: 600px;
+    text-align: center;
+    color: white;
+    font-family: 'Kanit', sans-serif;
+    margin-left: 50px;
+    margin-top: -20px;
+}
+
+.kepalacss {
+    color: white;
+    font-family: 'Oswald', sans-serif;
+    margin-top: 55px;
+
+}
+
+.judulcss{
+    display: flex;
+    justify-content: center;
+    margin-left: -45px;
+    margin-top: -20px;
+}
+
+.csspop{
+    width: 700px;
+    height: 400px;
+    background-color: #272829;
+    position: fixed;
+    z-index: 10;
+    border: 2px solid white;
+    border-radius: 5px;
+    visibility: hidden;
+    opacity: 0;
+    transition: .3s;
+}
+
+.opencss {
+    visibility: visible;
+    opacity: 1;
+}
+
+.bodyjs{
+    width: 600px;
+    text-align: center;
+    color: white;
+    font-family: 'Kanit', sans-serif;
+    margin-left: 50px;
+    margin-top: -20px;
+}
+
+.kepalajs {
+    color: white;
+    font-family: 'Oswald', sans-serif;
+    margin-top: 55px;
+}
+
+.juduljs{
+    display: flex;
+    justify-content: center;
+    margin-left: -55px;
+    margin-top: -20px;
+}
+
+.jspop{
+    width: 700px;
+    height: 400px;
+    background-color: #272829;
+    position: fixed;
+    z-index: 10;
+    border: 2px solid white;
+    border-radius: 5px;
+    visibility: hidden;
+    opacity: 0;
+    transition: .3s;
+}
+
+.openjs {
+    visibility: visible;
+    opacity: 1;
+}
+
+.bodypython{
+    width: 600px;
+    text-align: center;
+    color: white;
+    font-family: 'Kanit', sans-serif;
+    margin-left: 50px;
+    margin-top: -20px;
+}
+
+.kepalapython {
+    color: white;
+    font-family: 'Oswald', sans-serif;
+    margin-top: 55px;
+}
+
+.judulpython{
+    display: flex;
+    justify-content: center;
+    margin-left: -50px;
+    margin-top: -80px;
+}
+
+.pythonpop{
+    width: 700px;
+    height: 400px;
+    background-color: #272829;
+    position: fixed;
+    z-index: 10;
+    border: 2px solid white;
+    border-radius: 5px;
+    visibility: hidden;
+    opacity: 0;
+    transition: .3s;
+}
+
+.pythonui img {
+    width: 275px;
+    margin-top: -60px;
+}
+
+.openpython {
+    visibility: visible;
+    opacity: 1;
+}
+
+.bodyjava{
+    width: 600px;
+    text-align: center;
+    color: white;
+    font-family: 'Kanit', sans-serif;
+    margin-left: 50px;
+    margin-top: -20px;
+}
+
+.kepalajava {
+    color: white;
+    font-family: 'Oswald', sans-serif;
+    margin-top: 50px;
+}
+
+.juduljava{
+    display: flex;
+    justify-content: center;
+    margin-left: -50px;
+    margin-top: -20px;
+}
+
+.javapop{
+    width: 700px;
+    height: 400px;
+    background-color: #272829;
+    position: fixed;
+    z-index: 10;
+    border: 2px solid white;
+    border-radius: 5px;
+    visibility: hidden;
+    opacity: 0;
+    transition: .3s;
+}
+
+.openjava {
+    visibility: visible;
+    opacity: 1;
+}
+
+.bodyswift{
+    width: 600px;
+    text-align: center;
+    color: white;
+    font-family: 'Kanit', sans-serif;
+    margin-left: 50px;
+    margin-top: -20px;
+}
+
+.kepalaswift {
+    color: white;
+    font-family: 'Oswald', sans-serif;
+    margin-top: 50px;
+}
+
+.judulswift{
+    display: flex;
+    justify-content: center;
+    margin-left: -40px;
+    margin-top: -20px;
+}
+
+.swiftpop{
+    width: 700px;
+    height: 400px;
+    background-color: #272829;
+    position: fixed;
+    z-index: 10;
+    border: 2px solid white;
+    border-radius: 5px;
+    visibility: hidden;
+    opacity: 0;
+    transition: .3s;
+}
+
+.openswift {
+    visibility: visible;
+    opacity: 1;
+}
+
+.html img:hover, .css img:hover, .javascript img:hover, .python img:hover, .java img:hover, .swift img:hover {
+    transform: scale(1.1) translateY(-20px);
+}
+
+.header {
+    transform: translateY(-20px);
+    opacity: 0;
+    transition: 1s;
+}
+
+.headermuncul {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+.kiri {
+    transform: translateX(-50px);
+    opacity: 0;
+    transition: 1s;
+}
+
+.kanan {
+    transform: translateX(50px);
+    opacity: 0;
+    transition: 1s;
+}
+
+.kirimuncul {
+    transform: translateX(0);
+    opacity: 1;
+}
+
+.kananmuncul {
+    transform: translateX(0);
+    opacity: 1;
+}
+
+.tulisanmateri {
+    opacity: 0;
+    transform: translateY(-50px);
+    transition: 1s;
+}
+
+.tulisanmuncul {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.barissatu {
+    transform: translateX(-50px);
+    opacity: 0;
+    transition: 1s;
+}
+
+.barisdua {
+    transform: translateX(50px);
+    opacity: 0;
+    transition: 1s;
+}
+
+.barissatumuncul {
+    transform: translateX(0);
+    opacity: 1;
+}
+
+.barisduamuncul {
+    transform: translateX(0);
+    opacity: 1;
+}
+
+.tulisanfitur {
+    transform: translateY(-50px);
+    opacity: 0;
+    transition: 1s;
+}
+
+.tulisanfiturmuncul {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+.logofitur {
+    transform: translateX(-50px);
+    opacity: 0;
+    transition: 1s;
+}
+
+.logofiturmuncul {
+    transform: translateX(0);
+    opacity: 1;
+}
+
+.kirijoin {
+    transform: translateX(-100px);
+    opacity: 0;
+    transition: 1s;
+}
+
+.kananjoin {
+    transform: translateX(100px);
+    opacity: 0;
+    transition: 1s;
+}
+
+.kirijoinmuncul {
+    transform: translateX(0);
+    opacity: 1;
+}
+
+.kananjoinmuncul {
+    transform: translateX(0);
+    opacity: 1;
+}
+
+.containerjoin{
+    opacity: 0;
+    transition: 1s;
+}
+
+.containerjoinmuncul{
+    opacity: 1;
+}
+
+.materi, .fitur, .join, .gallery {
+    overflow-x: hidden;
+}
+
+.tombol:hover, .tomboljoin:hover{
+    transform: scale(1.05);
+}
+
+
+
+
+
